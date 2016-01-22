@@ -1,1 +1,2 @@
-# Notes
+# Creating a user
+The site is in a beta mode so any newly registered users are added as a "guest" in the database and must be manually set to a role of "user" to be able to log into the site. The user "tester" included in the friendorum_tester.sql file has already been changed to a user. 
